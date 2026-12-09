@@ -57,6 +57,5 @@
   "IsReleased": false,
   "TagsEnabled": true,
   "BuildText": "Project Showtime",
-  "IntroBodyTextLink": "https//:",
-  "IntroTitleTextLink": "https//:"
+  "IntroData": "https//:"
 }
