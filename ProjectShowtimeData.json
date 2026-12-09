@@ -56,6 +56,5 @@
   ],
   "IsReleased": false,
   "TagsEnabled": true,
-  "BuildText": "Project Showtime",
-  "IntroData": "https://raw.githubusercontent.com/ProjectMaxtime/ShowtimeNews/refs/heads/main/IntroText.json"
+  "BuildText": "Project Showtime"
 }
