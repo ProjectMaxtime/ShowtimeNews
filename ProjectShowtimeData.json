@@ -71,6 +71,6 @@
 	"BuildText": "Project Showtime Build",
 	"ShowtimeLogoLink": "https://raw.githubusercontent.com/ProjectMaxtime/ShowtimeNews/refs/heads/main/T_Showtime_New.png",
 	"CurrentReleasedDeveloperBuild": 1.0,
-	"CurrentReleasedBuild": 0.0,
+	"CurrentReleasedPublicBuild": 0.0,
 	"NewUpdateLink": "https://discord.gg/nFSzUMps9t"
 }
