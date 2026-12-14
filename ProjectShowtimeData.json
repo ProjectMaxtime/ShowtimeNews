@@ -69,5 +69,6 @@
 	"IsReleased": false,
 	"TagsEnabled": true,
 	"BuildText": "Project Showtime",
-	"ShowtimeLogoLink": "https://raw.githubusercontent.com/ProjectMaxtime/ShowtimeNews/refs/heads/main/T_Showtime_New.png"
+	"ShowtimeLogoLink": "https://raw.githubusercontent.com/ProjectMaxtime/ShowtimeNews/refs/heads/main/T_Showtime_New.png",
+	"CurrentReleasedBuild": "1.0.1"
 }
