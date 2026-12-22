@@ -24,7 +24,7 @@
 	"ContentCreator": [
 		"76561199138788429"
 	],
-	"WhiteListedPlayers": [
+	"WhitelistedPlayers": [
 		"76561199646299302",
 		"76561199275092719",
 		"76561199814033162",
@@ -37,7 +37,7 @@
 	"Fish": [
 		"76561199492335902"
 	],
-	"BlackListedPlayers": [
+	"BlacklistedPlayers": [
 		"76561199679461653",
 		"76561198004799213"
 	],
